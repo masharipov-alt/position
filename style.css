@@ -1,0 +1,122 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.container {
+    width: 1200px;
+    height: 2000px;
+    margin: 0px auto;
+}
+
+
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.header {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.header_nav {
+    width: 600px;
+    background-color: grey;
+    padding: 10px 20px;
+    position: fixed;
+    z-index: 100;
+}
+
+.header_nav_ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_nav_ul li {
+    list-style: none; 
+    font-size: 20px;
+    
+}
+
+main {
+    margin: 30px 0px;
+}
+
+main {
+    display: flex;
+}
+
+main > div {
+    border: 2px solid black;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    
+}
+/* Position - joylashgan joyi: static, relative, fixed */
+/* top, right, bottom, left */
+
+
+/*z-index - ustma ust navbatni o'zgartiradi  */
+.div1 {
+    height: 200px;
+    width: 200px;
+    padding: 10px;
+    background-color: red;
+    position: relative;
+    top: 150px;
+   left: 110px;
+    /* margn-left: 100px; */
+    z-index: 4;
+}
+
+.div2 {
+    height: 300px;
+    width: 300px;
+    padding: 10px;
+    background-color: green;
+    z-index: 3;
+    position: relative;
+    top: 100px;
+    right: 90px;
+}
+.div3 {
+    height: 400px;
+    width: 400px;
+    padding: 10px;
+    background-color: blue;
+    position: relative;
+    right: 370px;
+    z-index: 2;
+    top: 50px;
+}
+.div4 {
+    height: 500px;
+    width: 500px;
+    padding: 10px;
+    background-color: rgb(166, 255, 0);
+    position: relative;
+    right: 720px;
+    z-index: 1;
+}
+.div5 {
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    right: 960px;
+    z-index: 5;
+    top: 200px;
+    
+    color: azure;
+}
